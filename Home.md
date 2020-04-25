@@ -17,11 +17,41 @@ import中はOVRPluginをアップデートするか等、いくつかの確認�
 
 ## Player Settingsの設定
 Build Settingsを開きPlayer Settings…ボタンを押してPlayer Settings画面を出す。
+- レンダラーをOpenGLESにする
+- Bundle IDを指定する
 
+### レンダラーをOpenGLESにする
+Oculus Goの場合、Vulkanでは表示されない。
+### Bundle IDを指定する
+AndroidアプリなのでBundle IDを設定する。
+
+他のアプリと衝突しなければ良い。自分のドメインを持つものはドメインを逆に表記し、作成するアプリごとに一意の名前をドットで結ぶ。
+```
+jp.mydomain.dance
+```
+自分のドメインを持っていないなら、メールアドレス等を使えばよい。例えばメールアドレスが
+```
+myname@gmail.com
+```
+なら
+```
+com.gmail.myname.dance
+```
 XR Plugin ManagementタブでInstall XR Plugin Managementボタンを押す。
 
 インストールが終わりXR Plugin Management画面が出たらOculusにチェックを入れる。
 
 ## Build and Run
+File>Build and Runメニューを選ぶ。
+
+初めてビルドする時は、どこにapiファイルを置くか聞かれるので、任意の場所とapiファイルの名前を指定する。
+
+指定すればビルドが始まり、apiファイルが作られ、Oculus Go/Quest側に転送される。
+
+ただし、この状態でのアプリはOculus Go/Questの動きに追随しない。
+
+## OVRPlayerControllerの実体化
+AssetsからOculus/VR/PrefabsにあるOVRPlayerControllerをSceneにドラッグ＆ドロップして実体化する
+
 
 
