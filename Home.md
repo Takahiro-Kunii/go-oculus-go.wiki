@@ -55,3 +55,6 @@ AssetsからOculus/VR/PrefabsにあるOVRPlayerControllerをSceneにドラッグ
 
 
 
+## トゥーンシェーダー
+トゥーンシェーダーとしてUnityちゃんのトゥーンシェーダーを利用する。
+https://unity-chan.com
