@@ -1,4 +1,4 @@
-アプリがOculus Go/Questに転送され実行されるようにするために必要な作業は以下の通り
+アプリがOculus Go/Questに転送され実行されるVRアプリを作る一連の作業は以下の通り
 - 新規プロジェクトで3Dテンプレートを選ぶ
 - プラットフォームをAndroidに切り替える
 - Player Settingsを設定する
@@ -14,7 +14,7 @@ File>Build Settings…メニューで出てくるBuild Settings画面でAndroid�
 
 ![](https://github.com/Takahiro-Kunii/go-oculus-go/blob/master/docs/wiki/hello/2.png)
 
-## Player Settingsの設定する
+## Player Settingsを設定する
 上述のBuild Settings画面からPlayer Settings…ボタンを押してPlayer Settings画面を出す。
 この中のOther Settingsグループで以下の変更を行う。
 
@@ -62,7 +62,10 @@ XR Plugin ManagementタブでInstall XR Plugin Managementボタンを押す。
 File>Build and Runメニューを選ぶ。
 
 初めてビルドする時は、どこにapkファイルを置くか聞かれるので、任意の場所と任意のapkファイル名を指定する。指定すればビルドが始まり、apkファイルが作られ、Oculus Go/Quest側に転送される。<br/>
-ただし、この状態でのアプリはゴーグルを被った頭の動きに追随しない。
+ゴーグルをかぶると青空が見えるはず。ただし、この状態での画面はゴーグルを被った頭の動きに追随しない。
+
+起動されたアプリは他のアプリ同様にホームボタンで終了できる。<br/>
+Build and RunしたアプリはOculus Go/Quest内ではライブラリの「提供元不明のアプリ」内に入っているので、そこからいつでも呼び出せる。
 
 # VRアプリらしくゴーグルの動きで視点を変えられるようにする
 ゴーグルを被った頭の動きに視点を追随させたければ、Unity Asset StoreからOculus integrationをインストールしOVRCameraRigを使う。
@@ -104,4 +107,3 @@ GameObject>3D Object>Cubeメニューを選ぶと立方体が追加されるの�
 OVRCameraRigの方はposition[0,0,0]、Rotation[0,0,0]にしておけば、ゴーグルをかけた時に目の前に立方体が現れる。
 
 ![](https://github.com/Takahiro-Kunii/go-oculus-go/blob/master/docs/wiki/hello/14.png)
-
