@@ -98,6 +98,7 @@ Oculus integration AssetsからOculus/VR/PrefabsにあるOVRCameraRigをSampleSc
 ![](https://github.com/Takahiro-Kunii/go-oculus-go/blob/master/docs/wiki/hello/12.png)
 
 これで、ゴーグルの動きで視点を変えられるようになる。
+この時点で、元々のMain Cameraの方は削除して良い。放置しても特に問題はない。
 ## 終わりに
 SampleSceneには太陽と空しかないので、試しに立方体でも置くとわかりやすい。<br/>
 GameObject>3D Object>Cubeメニューを選ぶと立方体が追加されるのでposition[0,0,1]に配置する。<br/>
