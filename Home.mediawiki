@@ -1,2 +1,2 @@
-[[Oculus Go・Questで動くアプリの作成]]
-[[Unityでキャラクターを動かす]]
+* [[Oculus Go・Questで動くアプリの作成]]
+* [[Unityでキャラクターを動かす]]
