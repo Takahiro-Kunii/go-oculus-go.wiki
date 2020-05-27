@@ -73,7 +73,7 @@ Build and RunしたアプリはOculus Go/Quest内ではライブラリの「提�
 Oculus integrationを使わずXR Pluginをインストールした時点で用意されるXRアセットを使う方法もあるようだが未調査。
 
 ## Oculus integrationのインストール
-プロジェクトウィンドウのAsset Storeタブを選び、Unity Asset Store画面にする。
+プロジェクトウィンドウのAsset Storeタブ（無ければWindow>Asset Storeメニュー）を選び、Unity Asset Store画面にする。
 
 ![](https://github.com/Takahiro-Kunii/go-oculus-go/blob/master/docs/wiki/hello/8.png)
 
